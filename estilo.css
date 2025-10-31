@@ -1,0 +1,56 @@
+body{
+
+    background-color: hsl(332, 52%, 78%);
+    
+}
+
+ h1,h2,h3,h4{
+     color:antiquewhite;
+     border-bottom: 2px solid #ffffff;
+     padding-bottom: 8px;
+     margin-bottom: 30px;
+ }
+ h1{ 
+    font-size: 2.5rem;
+    text-align: center;
+ }
+ h2{
+    font-size: 2.5rem;
+    text-align: center;
+ }
+
+ h3{ 
+    font-size: 2.5rem;
+    text-align: center;
+ }
+ h4{
+    font-size: 2.5rem;
+    text-align: center;
+ }
+ ul,li{
+    padding-left: 20px;
+
+ }
+
+ .cartao{
+    background-color:aqua;
+    border-radius: 20px;
+    box-shadow: 0 5px 12px rgb(0,0,0,0,0,05);
+    max-width: 700%;
+    width: 100%;
+    padding: 30px;
+ }
+ .Avalicao{
+    border-top: 2px solid #e9ecef;
+    margin-top: 30px;
+    padding-top: 20px;
+ }
+ .estrelas{
+    font-size: 2.5rem;
+    color:bisque;
+    cursor: pointer;
+    margim-bottom: 20px;
+ }
+ .star{
+    transition: color 0.2s ease-in-out;
+ }
